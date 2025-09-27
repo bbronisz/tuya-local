@@ -94,6 +94,7 @@
                 "description": "[請按照這些說明找到您的 Local key]({devide_details_url})",
                 "data": {
                     "host": "IP位址或主機名",
+                    "port": "端口號（可選）",
                     "local_key": "Local key",
                     "protocol_version": "協議版本（如果不清楚，請選擇自動）",
                     "poll_only": "僅輪詢（如果設備無法正常運作，請選擇此項）"

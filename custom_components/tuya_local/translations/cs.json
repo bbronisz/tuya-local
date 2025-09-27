@@ -94,6 +94,7 @@
                 "description": "[Postupujte podle tohoto návodu pro získaní lokálního klíče (local_key) zařízení.]({device_details_url})",
                 "data": {
                     "host": "IP adresa nebo název hostitele (hostname)",
+                    "port": "Číslo portu (volitelné)",
                     "local_key": "lokální klíč (local_key)",
                     "protocol_version": "Verze protokolu (zkuste auto pokud ji neznáte)",
                     "poll_only": "Poll only (vyzkoušejte pokud zařízení úplně nefunguje)"
