@@ -36,6 +36,7 @@
                 "description": "{device_name}[Seguiu aquestes instruccions per a trobar l'identificador del dispositiu i la clau local.]({device_details_url})",
                 "data": {
                     "host": "Adreça IP o nom d'amfitrió",
+                    "port": "Número de port (opcional)",
                     "device_id": "ID del dispositiu (o ID del dispositiu del centre per a dispositius connectats a través de la passarel·la)",
                     "local_key": "Clau local",
                     "protocol_version": "Versió del protocol (intenteu-ho automàticament si no es coneix)",
@@ -92,6 +93,7 @@
                 "title": "Configureu el vostre dispositiu Tuya Local",
                 "data": {
                     "host": "Adreça IP o nom d'amfitrió",
+                    "port": "Número de port (opcional)",
                     "local_key": "Clau local",
                     "protocol_version": "Versió del protocol (intenteu-ho automàticament si no es coneix)",
                     "poll_only": "Només enquestes (proveu això si el vostre dispositiu no funciona completament)"

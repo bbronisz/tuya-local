@@ -1,7 +1,9 @@
 {
     "domain": "tuya_local",
-    "name": "Tuya Local",
-    "categories": ["hubs_protocols.wireless_protocols"],
+    "name": "Tuya Local - mod",
+    "categories": [
+        "hubs_protocols.wireless_protocols"
+    ],
     "codeowners": [
         "@make-all"
     ],
